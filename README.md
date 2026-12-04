@@ -36,15 +36,17 @@ The WiseTrack SDK is a powerful analytics tool for tracking user interactions, e
 
 Install the binary SDK with Swift Package Manager.
 
+If you previously installed WiseTrack through CocoaPods, remove the WiseTrack pod from your `Podfile` and run `pod install` before adding the Swift package.
+
 1. In Xcode, choose **File > Add Package Dependencies**.
 2. Enter `https://github.com/wisetrack-io/ios-sdk-spm.git` in the package search field.
-3. Choose a [published version](https://github.com/wisetrack-io/ios-sdk-spm/releases) and click **Add Package**.
+3. Choose version `3.0.0` or later and click **Add Package**.
 4. Add the `WiseTrackLib` library product to your app target.
 
 If your project uses a `Package.swift` manifest, add the package to `dependencies`:
 
 ```swift
-.package(url: "https://github.com/wisetrack-io/ios-sdk-spm.git", from: "2.7.2")
+.package(url: "https://github.com/wisetrack-io/ios-sdk-spm.git", from: "3.0.0")
 ```
 
 Then add `.product(name: "WiseTrackLib", package: "ios-sdk-spm")` to your target's dependencies.

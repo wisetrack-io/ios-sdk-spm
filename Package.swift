@@ -9,8 +9,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "WiseTrackLib",
-            url: "https://github.com/wisetrack-io/ios-sdk-spm/releases/download/2.7.2/WiseTrackLib.xcframework.zip",
-            checksum: "a46524d3ecd764e1bb87201a99fe4c1340527e38a367afec028eedc6457a58a8"
+            url: "https://github.com/wisetrack-io/ios-sdk-spm/releases/download/3.0.0/WiseTrackLib.xcframework.zip",
+            checksum: "6062a36f89c335af1e23d8f50233abff433801dc75e60dc13416d9f421b62caa"
         )
     ]
 )
