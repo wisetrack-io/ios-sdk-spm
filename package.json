@@ -1,6 +1,6 @@
 {
   "name": "@wisetrack-io/ios-sdk-spm",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "WiseTrack iOS SDK binary distribution for Swift Package Manager",
   "private": true,
   "license": "SEE LICENSE IN LICENSE",
